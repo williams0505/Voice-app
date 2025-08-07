@@ -1,0 +1,23 @@
+.Voice{
+  height: 300px;
+  width: 500px;
+  background-color: aqua;
+  box-shadow: gold;
+}
+h1{
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 50px;
+}
+label{
+  font-size: 40px;
+  color: brown;
+}
+input{
+  height: 30px;
+  width: 30;
+  border-radius: 50px;
+  border: brown;
+}
+input::placeholder{
+  padding: 40px;
+}
